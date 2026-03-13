@@ -1,0 +1,15 @@
+# Core scientific stack
+numpy>=1.24
+pandas>=2.0
+scipy>=1.11
+matplotlib>=3.7
+
+# Interactive widgets (Jupyter / Google Colab)
+ipywidgets>=8.0
+IPython>=8.0
+
+# Interactive plotting (Polyfit_Processor notebook views)
+plotly>=5.0
+
+# Notebook output stripping (dev / pre-commit)
+nbstripout>=0.6
